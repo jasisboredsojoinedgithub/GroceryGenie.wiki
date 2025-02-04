@@ -1,6 +1,6 @@
 # GroceryGenie
-[Project Overview](https://github.com/DickKemp/sample/wiki)
-[Project Board](https://github.com/users/DickKemp/projects/6)
+- [Project Overview](https://github.com/DickKemp/sample/wiki)
+- [Project Board](https://github.com/users/DickKemp/projects/6)
 # Requirements
 [Major Features](https://github.com/DickKemp/sample/wiki/features)
 [Prototypes](https://github.com/DickKemp/sample/wiki/prototypes)
