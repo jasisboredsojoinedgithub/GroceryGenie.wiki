@@ -1,4 +1,4 @@
-### Replace this with the project name
+### Grocery Genie
 * [Project Overview](../wiki)
 ### Requirements
 * [Major Features](../wiki/features)
