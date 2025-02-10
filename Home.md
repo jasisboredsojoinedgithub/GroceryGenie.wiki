@@ -15,7 +15,7 @@ What Will Be Completed This Semester:
 - Project Lead: Jiamin Wang
 - Project Manager: 
 - Architect / Tech lead: Jiamin Wang
-- Developers: Jiamin Wang
+- Developers: Jiamin Wang, Dimpal Lad
 - DevOps / Automation: << replace this with first name of person(s) that assume this role >>
 - Test Engineer: << replace this with first name of person(s) that assume this role >>
 - UX Designer: << replace this with first name of person(s) that assume this role >>
