@@ -16,7 +16,8 @@
 2. PostgreSQL (Azure Database for PostgreSQL) - SQL database for user management, transactions, and structured data
 
 ## AI/ML Integration (Grocery Recognition & Recipe Recommendation)
-Gemini API (Google AI) - AI-powered recipe recommendation based on available groceries
+1. Gemini API (Google AI) - AI-powered recipe recommendation based on available groceries
+2. Google Vision API - Detects grocery items in images
 
 ## Cloud & Infrastructure (Azure-Based Hosting & Services)
 1. Azure App Service - Hosting for backend API (Node.js & Express)
