@@ -2,7 +2,7 @@
 This project aims to simplify grocery management and meal planning through AI-powered automation. By integrating grocery recognition, an inventory database, and a recipe recommendation engine, we help users reduce food waste, track expiration dates, and make meal planning easier.
 
 ## Project vision
-**"Simplifying grocery management and meal planning with AI-powered automation."**
+**"Simplifying grocery management and meal planning with AI-powered automation🚀."**
 
 ## Project Scope
 What Will Be Completed This Semester:
