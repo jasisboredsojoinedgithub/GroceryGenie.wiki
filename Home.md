@@ -18,7 +18,7 @@ What Will Be Completed This Semester:
 - Developers: Jiamin Wang, Dimpal Lad
 - DevOps / Automation: Rishika Shankara
 - Test Engineer: Sai Abhishek Yadav Battula
-- UX Designer: Niharika Mysore Prakasha
+- UX Designer: Niharika Mysore Prakasha, Monitha Kothuru
 - Requirements Engineer: Niharika Mysore Prakasha, Rishika Shankar, Dimpal Lad
 # Project Risks
 * AI accuracy challenges: Grocery recognition may misidentify items, leading to incorrect inventory records.
