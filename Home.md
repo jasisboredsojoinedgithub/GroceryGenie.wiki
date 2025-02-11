@@ -18,8 +18,8 @@ What Will Be Completed This Semester:
 - Developers: Jiamin Wang, Dimpal Lad
 - DevOps / Automation: << replace this with first name of person(s) that assume this role >>
 - Test Engineer: << replace this with first name of person(s) that assume this role >>
-- UX Designer: << replace this with first name of person(s) that assume this role >>
-- Requirements Engineer: << replace this with first name of person(s) that assume this role >>
+- UX Designer: Niharika Mysore Prakasha
+- Requirements Engineer: Niharika Mysore Prakasha
 # Project Risks
 * AI accuracy challenges: Grocery recognition may misidentify items, leading to incorrect inventory records.
 * Integration complexity: Ensuring smooth communication between AI, database, and UI components.
