@@ -27,6 +27,6 @@ What Will Be Completed This Semester:
 
 # Assumptions
 * Users are willing to scan groceries manually.
-* A basic mobile UI with manual item management is sufficient for early adoption.
+* A basic mobile web app UI with manual item management is sufficient for early adoption.
 * Recipe recommendations based on available ingredients will provide enough value without advanced personalization.
 * AI-powered grocery recognition will perform accurately with minimal errors in detecting items.
