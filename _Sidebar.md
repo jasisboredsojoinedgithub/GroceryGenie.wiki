@@ -1,5 +1,6 @@
 ### Grocery Genie
 * [Project Overview](../wiki)
+* [Project Board](../wiki/projectboard)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
