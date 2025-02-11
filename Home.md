@@ -19,7 +19,7 @@ What Will Be Completed This Semester:
 - DevOps / Automation: Rishika Shankara
 - Test Engineer: Sai Abhishek Yadav Battula
 - UX Designer: Niharika Mysore Prakasha
-- Requirements Engineer: Niharika Mysore Prakasha, Rishika Shankar
+- Requirements Engineer: Niharika Mysore Prakasha, Rishika Shankar, Dimpal Lad
 # Project Risks
 * AI accuracy challenges: Grocery recognition may misidentify items, leading to incorrect inventory records.
 * Integration complexity: Ensuring smooth communication between AI, database, and UI components.
