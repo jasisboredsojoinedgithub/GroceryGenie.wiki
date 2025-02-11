@@ -13,13 +13,13 @@ What Will Be Completed This Semester:
 
 # Roles
 - Project Lead: Jiamin Wang
-- Project Manager: 
+- Project Manager: Monitha Kothuru
 - Architect / Tech lead: Jiamin Wang, Dimpal Lad
 - Developers: Jiamin Wang, Dimpal Lad
-- DevOps / Automation: << replace this with first name of person(s) that assume this role >>
-- Test Engineer: << replace this with first name of person(s) that assume this role >>
+- DevOps / Automation: Rishika Shankara
+- Test Engineer: Sai Abhishek Yadav Battula
 - UX Designer: Niharika Mysore Prakasha
-- Requirements Engineer: Niharika Mysore Prakasha
+- Requirements Engineer: Niharika Mysore Prakasha, Rishika Shankar
 # Project Risks
 * AI accuracy challenges: Grocery recognition may misidentify items, leading to incorrect inventory records.
 * Integration complexity: Ensuring smooth communication between AI, database, and UI components.
