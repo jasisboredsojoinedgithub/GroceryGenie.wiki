@@ -16,11 +16,11 @@ Process:
 2. Automated Testing
 
 To ensure system reliability, we will integrate automated testing at various levels:
-* 	Frontend:
-* 		Jest + React Testing Library → UI component and unit tests for React.js.
-* 		Backend:
-* 		Postman (Newman CLI) → API contract testing.
-* 		Jest / Supertest → Unit and integration testing for Express.js API.
-* 		AI Model Testing:
-* 		Automated validation of Google Vision API image recognition accuracy.
-* 		Performance monitoring for Gemini API recipe recommendations.
+* Frontend:
+* Jest + React Testing Library → UI component and unit tests for React.js.
+* Backend:
+* Postman (Newman CLI) → API contract testing.
+* Jest / Supertest → Unit and integration testing for Express.js API.
+* AI Model Testing:
+* Automated validation of Google Vision API image recognition accuracy.
+* Performance monitoring for Gemini API recipe recommendations.
