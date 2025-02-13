@@ -9,18 +9,18 @@ We will implement a Continuous Integration and Continuous Deployment (CI/CD) pip
 *  Backend Deployment (Node.js + Express) → Deployed to Azure App Service after passing tests.
 *  Database Migrations → Automated migrations for PostgreSQL (Azure Database) and schema updates in MongoDB (Azure Cosmos DB).
 Process:
-•Code pushed to GitHub triggers automated builds.
-•Linting and unit tests run before merging pull requests.
-•On merge to the main branch, the app is automatically deployed to the Azure environment.
+* Code pushed to GitHub triggers automated builds.
+* Linting and unit tests run before merging pull requests.
+* On merge to the main branch, the app is automatically deployed to the Azure environment.
 
 2. Automated Testing
 
 To ensure system reliability, we will integrate automated testing at various levels:
-	•	Frontend:
-	•	Jest + React Testing Library → UI component and unit tests for React.js.
-	•	Backend:
-	•	Postman (Newman CLI) → API contract testing.
-	•	Jest / Supertest → Unit and integration testing for Express.js API.
-	•	AI Model Testing:
-	•	Automated validation of Google Vision API image recognition accuracy.
-	•	Performance monitoring for Gemini API recipe recommendations.
+* 	Frontend:
+* 		Jest + React Testing Library → UI component and unit tests for React.js.
+* 		Backend:
+* 		Postman (Newman CLI) → API contract testing.
+* 		Jest / Supertest → Unit and integration testing for Express.js API.
+* 		AI Model Testing:
+* 		Automated validation of Google Vision API image recognition accuracy.
+* 		Performance monitoring for Gemini API recipe recommendations.
