@@ -5,9 +5,9 @@ Planned Automation Strategies
 1. CI/CD Pipeline (GitHub Actions + Azure)
 
 We will implement a Continuous Integration and Continuous Deployment (CI/CD) pipeline using GitHub Actions to automate:
-a. Frontend Deployment (React.js) → Deployed to Azure Static Web Apps after successful builds.
-b. Backend Deployment (Node.js + Express) → Deployed to Azure App Service after passing tests.
-c. Database Migrations → Automated migrations for PostgreSQL (Azure Database) and schema updates in MongoDB (Azure Cosmos DB).
+*  Frontend Deployment (React.js) → Deployed to Azure Static Web Apps after successful builds.
+*  Backend Deployment (Node.js + Express) → Deployed to Azure App Service after passing tests.
+*  Database Migrations → Automated migrations for PostgreSQL (Azure Database) and schema updates in MongoDB (Azure Cosmos DB).
 Process:
 •Code pushed to GitHub triggers automated builds.
 •Linting and unit tests run before merging pull requests.
