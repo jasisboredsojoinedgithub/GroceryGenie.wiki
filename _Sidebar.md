@@ -1,6 +1,6 @@
 ### Grocery Genie
 * [Project Overview](../wiki)
-* [Project Board](../wiki/projectboard)
+* [[Project Board]](https://github.com/jasisboredsojoinedgithub/GroceryGenie)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
