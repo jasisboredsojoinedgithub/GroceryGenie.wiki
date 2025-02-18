@@ -1,0 +1,5 @@
+![Home Screen - Grocery Inventory](https://github.com/user-attachments/assets/7db0985d-ea6c-44d4-89f6-b21fbdf25bf8)
+![Grocery Recognition Screen](https://github.com/user-attachments/assets/881db84d-b78e-4083-85b1-a839d96bf0da)
+![Manual Entry Screen](https://github.com/user-attachments/assets/d13a7e09-13ba-4f0e-aad6-34112f371766)
+![Recipe Recommendation Screen](https://github.com/user-attachments/assets/bf75368f-47ca-4d65-919e-a90044b61457)
+![User Authentication Screens](https://github.com/user-attachments/assets/d54c4f3e-13d4-497c-bfb0-68a434d2d941)
