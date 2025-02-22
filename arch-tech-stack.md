@@ -3,6 +3,7 @@
 2. Redux Toolkit / React Context API - State management for user data & grocery inventory
 3. Material-UI - Styling and UI components
 4. Axios - Handles API requests to backend
+5. Typescript
 
 ## Backend (Server & Business Logic)
 1. Node.js + Express.js - Backend framework for handling API requests
