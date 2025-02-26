@@ -1,6 +1,6 @@
 # Project Status Update
 
-### End of Sprint 1
+### Mid of Sprint 1
 ### Date: 2/25/2025
 
 ## Major Project Feature Summary:
@@ -9,10 +9,11 @@
 
 | Feature                                  | Status           | Completion Percentage |
 |------------------------------------------|------------------|-----------------------|
-| Database Configuration                   | :yellow_circle:  | In Progress          |
-| Grocery Inventory Backend API            | :yellow_circle:  | In Progress          |
-| Profile Management                       | :yellow_circle:  | In Progress          |
-| User Registration & Login                | :orange_circle:  | Ready for Testing    |
+| Database Configuration                   | :green_circle:   | In Progress          |
+| Backend API Configuration                | :green_circle:   | In Progress          |
+| Grocery Inventory Backend API            | :green_circle:   | In Progress          |
+| Profile Management                       | :green_circle:   | In Progress          |
+| User Registration & Login                | :green_circle:   | Ready for Testing    |
 | Testing Infrastructure                   | :red_circle:     | 0%                    |
 
 ## Current Project Status: AMBER
@@ -29,9 +30,11 @@ The project is progressing, but several key features are still in development. O
 
 - **Jiamin**: Focused on backend infrastructure setup, specifically **Database Configuration** and **Grocery Inventory Backend API**.
   - **This coming week:** Finalize backend API and prepare it for testing.
-
+- **Monitha**: Update the srpint 1 plan and divide into sub issues. Plan for Sprint 2.
 - **Dimpal**: Worked on **Profile Management**, ensuring seamless user data handling.
-  - **This coming week:** Complete profile management features and assist in testing **User Registration & Login**.
+- **Niharika**: Worked on **User Registration & Login** and completed it.
+  - **This coming week: ** Complete profile management features and assist in testing **User Registration & Login**.
+
 
 ## Team activities:
 
@@ -46,5 +49,5 @@ The project is progressing, but several key features are still in development. O
 
 ## Other Comments:
 
-- No blockers at the moment, but testing delays could affect the sprint timeline.
+- No comment this moment.
 
