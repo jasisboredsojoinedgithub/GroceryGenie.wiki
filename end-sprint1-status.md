@@ -9,10 +9,10 @@
 
 | Feature                                  | Status           | Completion Percentage |
 |------------------------------------------|------------------|-----------------------|
-| Database Configuration                   | :yellow_circle:  | In Progress          |
-| Grocery Inventory Backend API            | :yellow_circle:  | In Progress          |
-| Profile Management                       | :yellow_circle:  | In Progress          |
-| User Registration & Login                | :orange_circle:  | Ready for Testing    |
+| Database Configuration                   | :green_circle:   | In Progress          |
+| Grocery Inventory Backend API            | :Green_circle:   | In Progress          |
+| Profile Management                       | :Green_circle:   | In Progress          |
+| User Registration & Login                | :green_circle:   | Ready for Testing    |
 | Testing Infrastructure                   | :red_circle:     | 0%                    |
 
 ## Current Project Status: AMBER
