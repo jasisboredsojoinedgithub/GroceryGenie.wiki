@@ -32,8 +32,9 @@ The project is progressing, but several key features are still in development. O
   - **This coming week:** Finalize backend API and prepare it for testing.
 
 - **Dimpal**: Worked on **Profile Management**, ensuring seamless user data handling.
-_**Niharika** Worked on **User Registration & Login** and completed it.
-  - **This coming week:** Complete profile management features and assist in testing **User Registration & Login**.
+- **Niharika**: Worked on **User Registration & Login** and completed it.
+  - **This coming week: ** Complete profile management features and assist in testing **User Registration & Login**.
+
 
 ## Team activities:
 
