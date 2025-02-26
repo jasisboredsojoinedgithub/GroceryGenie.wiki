@@ -11,7 +11,7 @@
 |------------------------------------------|------------------|-----------------------|
 | Database Configuration                   | :green_circle:   | In Progress          |
 | Grocery Inventory Backend API            | :green_circle:   | In Progress          |
-| Profile Management                       | :Green_circle:   | In Progress          |
+| Profile Management                       | :green_circle:   | In Progress          |
 | User Registration & Login                | :green_circle:   | Ready for Testing    |
 | Testing Infrastructure                   | :red_circle:     | 0%                    |
 
