@@ -30,7 +30,7 @@ The project is progressing, but several key features are still in development. O
 
 - **Jiamin**: Focused on backend infrastructure setup, specifically **Database Configuration** and **Grocery Inventory Backend API**.
   - **This coming week:** Finalize backend API and prepare it for testing.
-- **Monitha**: Update the srpint 1 plan and divide into sub issues. Plan for Sprint 2.
+- **Monitha**: Wroking on Updating the srpint 1 plan and divide into sub issues. Plan for Sprint 2 in progress.
 - **Dimpal**: Worked on **Profile Management**, ensuring seamless user data handling.
 - **Niharika**: Worked on **User Registration & Login** and completed it.
   - **This coming week: ** Complete profile management features and assist in testing **User Registration & Login**.
