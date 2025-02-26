@@ -37,7 +37,7 @@ The project is progressing, but several key features are still in development. O
 
 - Sprint planning and backlog refinement (2/20/2025)
 - Stand-up meetings on 2/21 and 2/23
-- Pair programming on API development (2/22, Frank & Chai)
+- Pair programming on API development (2/22, Jiamin & Dimpal)
 
 ## Team Project Decisions:
 
