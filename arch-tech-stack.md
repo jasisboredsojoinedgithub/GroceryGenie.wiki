@@ -1,16 +1,13 @@
-## Frontend (User Interface & Client-Side Logic)
-1. React.js - Frontend framework for building an interactive UI
-2. Redux Toolkit / React Context API - State management for user data & grocery inventory
-3. Material-UI - Styling and UI components
-4. Axios - Handles API requests to backend
-5. Typescript
+## Full Stack Development (Frontend & Backend)
 
-## Backend (Server & Business Logic)
-1. Node.js + Express.js - Backend framework for handling API requests
-2. MongoDB (with Mongoose ORM) - NoSQL database for managing grocery inventory and AI-generated recipes
-3. PostgreSQL - SQL database for handling structured data like user management & transactions
-4. JWT (JSON Web Tokens) - User authentication and session management
-5. RESTful APIs - API communication between frontend and backend
+1. **Flask** - Python micro web framework for handling routing and business logic.
+2. **Jinja2** - Template engine built into Flask for rendering dynamic HTML pages.
+3. **Flask-WTF** - Form handling and validation library to simplify form creation and validation.
+4. **Flask-RESTful** - Extension for building RESTful APIs, facilitating the definition of API endpoints.
+5. **Flask-SQLAlchemy** - ORM library to streamline database interactions.
+6. **Flask-Login** - User authentication and session management.
+7. **Flask-Migrate** - Database migration tool based on Alembic.
+8. **Flask-CORS** - Handles Cross-Origin Resource Sharing (CORS) issues.
 
 ## Database 
 1. MongoDB (Azure Cosmos DB - MongoDB API) - NoSQL database for storing grocery items and AI-generated recipes
