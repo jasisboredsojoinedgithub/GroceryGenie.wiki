@@ -27,10 +27,10 @@ The project is progressing, but several key features are still in development. O
 
 ## Individual Team Member Status:
 
-- **Frank**: Focused on backend infrastructure setup, specifically **Database Configuration** and **Grocery Inventory Backend API**.
+- **Jiamin**: Focused on backend infrastructure setup, specifically **Database Configuration** and **Grocery Inventory Backend API**.
   - **This coming week:** Finalize backend API and prepare it for testing.
 
-- **Chai**: Worked on **Profile Management**, ensuring seamless user data handling.
+- **Dimpal**: Worked on **Profile Management**, ensuring seamless user data handling.
   - **This coming week:** Complete profile management features and assist in testing **User Registration & Login**.
 
 ## Team activities:
