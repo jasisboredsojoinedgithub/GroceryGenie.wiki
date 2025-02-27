@@ -9,6 +9,7 @@
 
 | Feature                                  | Status           | Completion Percentage |
 |------------------------------------------|------------------|-----------------------|
+| Set up project structure                 | :green_circle:   | Completed             |
 | Database Configuration                   | :green_circle:   | In Progress          |
 | Backend API Configuration                | :green_circle:   | In Progress          |
 | Profile Management                       | :green_circle:   | In Progress          |
