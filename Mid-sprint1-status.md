@@ -34,7 +34,7 @@ The project is progressing, but several key features are still in development. O
 - **Monitha**: Wroking on Updating the srpint 1 plan and divide into sub issues. Plan for Sprint 2 in progress.
 - **Dimpal**: Worked on **Profile Management**, ensuring seamless user data handling.
 - **Niharika**: Worked on **User Registration & Login** and completed it.
-   - **This coming week: ** Complete profile management features and assist in testing **User Registration & Login**.
+   - **This coming week**: Complete profile management features and assist in testing **User Registration & Login**.
 
 
 ## Team activities:
