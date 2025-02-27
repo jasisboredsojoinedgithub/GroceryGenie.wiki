@@ -14,6 +14,7 @@
 | Profile Management                       | :green_circle:   | In Progress          |
 | User Registration & Login                | :green_circle:   | Ready for Testing    |
 | Testing Infrastructure                   | :red_circle:     | 0%                    |
+| Set up Github Action pipeline            | :red_circle:     | 0%                    |
 
 ## Current Project Status: AMBER
 
