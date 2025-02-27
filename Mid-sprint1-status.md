@@ -10,9 +10,9 @@
 | Feature                                  | Status           | Completion Percentage |
 |------------------------------------------|------------------|-----------------------|
 | Set up project structure                 | :green_circle:   | Completed             |
-| Database Configuration                   | :green_circle:   | In Progress          |
-| Backend API Configuration                | :green_circle:   | In Progress          |
-| Profile Management                       | :green_circle:   | In Progress          |
+| Database Configuration                   | :orange_circle:   | In Progress          |
+| Backend API Configuration                | :orange_circle:   | In Progress          |
+| Profile Management                       | :orange_circle:   | In Progress          |
 | User Registration & Login                | :green_circle:   | Ready for Testing    |
 | Testing Infrastructure                   | :red_circle:     | 0%                    |
 | Set up Github Action pipeline            | :red_circle:     | 0%                    |
