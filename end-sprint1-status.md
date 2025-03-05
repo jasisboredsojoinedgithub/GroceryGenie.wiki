@@ -12,7 +12,7 @@
 | Project Structure Setup               | :green_circle:  | 100%                  |
 | Database Configuration                | :green_circle: | 90                   |
 | Backend AI API Configuration             | :green_circle: | 90%                   |
-| Profile Management                    | :green_circle: |                    |
+| Profile Management                    | :green_circle: |    75%                |
 | User Registration & Login             | :green_circle:  | 100%                  |
 | Testing Infrastructure                | :red_circle:    | 0%                    |
 | GitHub Action Pipeline Setup          | :red_circle:    | 0%                    |
