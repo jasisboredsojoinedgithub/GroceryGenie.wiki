@@ -30,7 +30,7 @@ The project is progressing; however, several key features are still under develo
 
 ## Individual Team Member Status:
 
-- **Jiamin**: Continued work on backend infrastructure, focusing on Database Configuration and Backend API development. Finalized the them and prepare it for testing.
+- **Jiamin**: Continued work on backend infrastructure, focusing on Database Configuration and Backend AI API development. Finalized the them and prepare it for testing.
 
 - **Monitha**: Updated the Sprint 1 plan and divided tasks into sub-issues; initiated planning for Sprint 2.Concentrated on advancing the Profile Management feature and assist in setting up the Testing Infrastructure.
 - **Dimpal**: Continued on the profile management page and help in configure the database.
