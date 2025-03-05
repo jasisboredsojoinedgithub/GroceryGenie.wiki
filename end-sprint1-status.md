@@ -14,8 +14,8 @@
 | Backend AI API Configuration             | :green_circle: | 90%                   |
 | Profile Management                    | :green_circle: |    75%                |
 | User Registration & Login             | :green_circle:  | 100%                  |
-| Testing Infrastructure                | :red_circle:    | 0%                    |
-| GitHub Action Pipeline Setup          | :red_circle:    | 0%                    |
+| Testing Infrastructure                | :orange_circle:    | 50%                    |
+| GitHub Action Pipeline Setup          | :orange_circle:    | 50%                    |
 
 ## Current Project Status
 
