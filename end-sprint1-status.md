@@ -51,4 +51,4 @@ The project is progressing; however, several key features are still under develo
 
 ## Other Comments:
 
-No comments
+* Try to figur out the error in profile page
