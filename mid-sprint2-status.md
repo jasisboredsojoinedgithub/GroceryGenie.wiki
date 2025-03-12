@@ -45,8 +45,7 @@ _For each team member, describe what work was done in the past week, how it cont
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Working group meeting 3/08/2025 All
 
 ## Team Project Decisions:
 
