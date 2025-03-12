@@ -11,13 +11,14 @@ _below specify which sprint, and whether it is the End of the sprint, or Mid of 
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Getting the time module | :green_circle: | 100% |
-| Time reporting dashboard | :yellow_circle: | 40% |
-| Prediction Module | :yellow_circle: | 15% |
-| Performance testing | :red_circle: | 0% |
-| Integration of authentication with platform | :yellow_circle: | 10% |
-| Full CI/CD implementation to AWS | :red_circle: | 0% |
-| Usability testing | :red_circle: | 0% |
+| Image Upload (detect items) | yellow_circle: | 50% |
+| Manual addition & deletion of grocery items | :yellow_circle: | 40% |
+| Database for grocery tracking | :yellow_circle: | 70% |
+| Recipe recommendations based on fridge contents:| yellow_circle: | 30% |
+| CI/CD Pipeline (GitHub Actions for automated deployment) | :yellow_circle: | 10% |
+| Performance optimization for AI image recognition | :red_circle: | 0% |
+| Security (authentication & data protection) | yellow_circle: | 50% |
+
 
 ## Current Project Status: AMBER
 _give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
