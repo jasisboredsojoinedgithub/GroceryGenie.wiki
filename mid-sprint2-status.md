@@ -35,11 +35,10 @@ main goal is to finish the get the time feature.
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **This coming week:** compete the testing pipeline 
+* **Jiamin**: I have configured the database and merge the backend file. I also add the photo upload feature as front end interface and working on the backend logic.
+     **This coming week:** compete the photo upload logic in the backend
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **This coming week:** be able to run one full performance test
+
 
 
 ## Team activities:
