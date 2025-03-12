@@ -4,7 +4,7 @@ _remove any comments in this markdown file that are italicized._
 
 _below specify which sprint, and whether it is the End of the sprint, or Mid of the sprint, and provide date._
 ### Mid of Sprint N
-### Date:  9/20/2024
+### Date:  03/11/2025
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -23,23 +23,18 @@ _below specify which sprint, and whether it is the End of the sprint, or Mid of 
 ## Current Project Status: Green
 _give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we all be back on track
+We are focusing on the frontend design and also encapsulate the UI components.
 
 ## Team Goals for the upcoming week: 
 _describe the major goals that the team will focus on for the next week_
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
+Finish Sprint 2 and complete the photo upload feature. Develop the frontend design as well as the UI components.
 
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
 * **Jiamin**: I have configured the database and merge the backend file. I also add the photo upload feature as front end interface and working on the backend logic.
-     **This coming week:** compete the photo upload logic in the backend
-
-
-
+     **This coming week:** compete the photo upload logic in the backend. Add navigation bar to link the pages.
 
 ## Team activities:
 
