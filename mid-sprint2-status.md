@@ -39,7 +39,8 @@ _For each team member, describe what work was done in the past week, how it cont
 
 *  Niharika Mysore Prakasha : Completed user registration and login UI design sending authentication part for testing, Finished designing the cart page, 
     permission added to database need to connect the pages
-    This coming week: need to complete the cart page with functional and connect pages to database
+   
+ **This coming week**: need to complete the cart page with functional and connect pages to database
 
 ## Team activities:
 
