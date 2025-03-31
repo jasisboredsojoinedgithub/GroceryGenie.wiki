@@ -11,7 +11,7 @@ _below specify which sprint, and whether it is the End of the sprint, or Mid of 
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Image Upload (detect items) | 🟢 : | 100% |
+| Image Upload (detect items) | 🟢  | 100% |
 | Manual addition & deletion of grocery items | :yellow_circle: | 70% |
 | Database for grocery tracking | :yellow_circle: | 70% |
 | Recipe recommendations based on fridge contents| :yellow_circle: | 30% |
