@@ -3,8 +3,8 @@
 _remove any comments in this markdown file that are italicized._
 
 _below specify which sprint, and whether it is the End of the sprint, or Mid of the sprint, and provide date._
-### Mid of Sprint N
-### Date:  03/11/2025
+### End of Sprint 2
+### Date:  03/25/2025
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
