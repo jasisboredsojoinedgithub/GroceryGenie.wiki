@@ -36,6 +36,8 @@ _For each team member, describe what work was done in the past week, how it cont
 
 * **Jiamin**: Working on the backend AI API analysis routes and connecting it with the image process function.
 
+* **Monitha**: Working on creating new tickets for each person and also refining home page with Niharika.
+
 ## Team activities:
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
