@@ -34,7 +34,7 @@ main goal is to finish the get the time feature.
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
+* **Dimpal**: Created the blob storage in Azure. Working on azure connection with flask app. Research on OCR api.
      **This coming week:** compete the testing pipeline 
 
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
