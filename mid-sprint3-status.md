@@ -35,7 +35,6 @@ main goal is to finish the get the time feature.
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
 * **Dimpal**: Created the blob storage in Azure. Working on azure connection with flask app. Research on OCR api.
-     **This coming week:** compete the testing pipeline 
 
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **This coming week:** be able to run one full performance test
