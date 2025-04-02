@@ -4,7 +4,7 @@ _remove any comments in this markdown file that are italicized._
 
 _below specify which sprint, and whether it is the End of the sprint, or Mid of the sprint, and provide date._
 ### Mid of Sprint N
-### Date:  9/20/2024
+### Date:  04/01/2025
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -42,9 +42,7 @@ _For each team member, describe what work was done in the past week, how it cont
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
-
+* Working group meeting 03/29/2022 All
 ## Team Project Decisions:
 
 _Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
