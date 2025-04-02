@@ -20,7 +20,7 @@
 #### Sprint 2
 * [Sprint 2 Objectives](../wiki/start-sprint2-plan)
 * [Mid Sprint 2 status](../wiki/mid-sprint2-status)
-* [End Sprint 2 status](../wiki/wiki/End-of-Sprint-2)
+* [End Sprint 2 status](../wiki/End-of-Sprint-2)
 #### Sprint 3
 * [Sprint 3 Objectives](../wiki/start-sprint3-plan)
 * [Mid Sprint 3 status](../wiki/mid-sprint3-status)
