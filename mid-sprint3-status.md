@@ -11,19 +11,17 @@ _below specify which sprint, and whether it is the End of the sprint, or Mid of 
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Image Upload (detect items) | :yellow_circle: | 50% |
-| Manual addition & deletion of grocery items | :yellow_circle: | 40% |
+| Image Upload (detect items) | :yellow_circle: | 70% |
+| Manual addition & deletion of grocery items | :yellow_circle: | 80% |
 | Database for grocery tracking | :yellow_circle: | 70% |
-| Recipe recommendations based on fridge contents| :yellow_circle: | 30% |
+| Recipe recommendations based on fridge contents| :yellow_circle: | 50% |
 | CI/CD Pipeline (GitHub Actions for automated deployment) | :yellow_circle: | 10% |
-| Performance optimization for AI image recognition | :red_circle: | 0% |
 | Security (authentication & data protection) | :yellow_circle: | 50% |
 
-## Current Project Status: AMBER
+## Current Project Status
 _give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then weâ€™ll be back on track
+In mid sprint 3, we are in the process of connecting the blob database to store the uri refers to the uploaded photos. The backend api analysis routes is still in the development.
 
 ## Team Goals for the upcoming week: 
 _describe the major goals that the team will focus on for the next week_
@@ -36,8 +34,7 @@ _For each team member, describe what work was done in the past week, how it cont
 
 * **Dimpal**: Created the blob storage in Azure. Working on azure connection with flask app. Research on OCR api.
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **This coming week:** be able to run one full performance test
+* **Jiamin**: Working on the backend AI API analysis routes and connecting it with the image process function.
 
 ## Team activities:
 
