@@ -37,8 +37,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Jiamin**: Working on the backend AI API analysis routes and connecting it with the image process function.
 
 * **Monitha**: Working on creating new tickets for each person and also refining home page with Niharika.
-
-  * Niharika : Working on refining the UI design of All the pages Dashboard, Home, Login, User Profile
+ 
+* **Niharika : Working on refining the UI design of All the pages Dashboard, Home, Login, User Profile
 
 ## Team activities:
 
