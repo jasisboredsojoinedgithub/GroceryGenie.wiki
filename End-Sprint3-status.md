@@ -55,6 +55,10 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 **Jiamin**  
 -  Implemented the `/grocery_analyze` endpoint to extract grocery items from an uploaded image and update the dashboard with detected items.  
 -  Implemented the `/analyze` endpoint to generate recipe suggestions using OpenAI based on the current fridge inventory, and display them on the suggestion page.
+**Dimpal**  
+-  Implemented a user profile management feature that allows users to view and update their personal information. Integrated Azure Blob Storage for 
+   secure and scalable profile image uploads with fallback to a default image. 
+-  Implementing image upload functionality that stores user-uploaded images in Azure Blob Storage and retrieves a public URL 
 
 
 
