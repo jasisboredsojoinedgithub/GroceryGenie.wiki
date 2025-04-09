@@ -57,7 +57,7 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 ## Team activities:
 
 Sprint Review Meeting (04/03/2025) – Discussed Functionalities that has to be completed by the week (All members attended).
-Sprint Review Meeting (04/06/2025) – Reviewed completed features, assessed pending tasks, and planned upcoming sprint goals (All members attended).
+Sprint Review Meeting (04/07/2025) – Reviewed completed features, assessed pending tasks, and planned upcoming sprint goals (All members attended).
 
 ## Team Project Decisions:
 
