@@ -61,7 +61,9 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
    secure and scalable profile image uploads with fallback to a default image. 
 -  Implementing image upload functionality that stores user-uploaded images in Azure Blob Storage and retrieves a public URL 
 
-
+**Rishika**
+-  Implemented a CI/CD pipeline using GitHub Actions for automatic deployment of the Flask app to Azure App Service.
+-  Configured secure deployment using Azure publish profile and GitHub Secrets, and verified successful live deployment.
 
 ## Team activities:
 
