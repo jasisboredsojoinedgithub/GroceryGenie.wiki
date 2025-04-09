@@ -64,6 +64,7 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 **Rishika**
 -  Implemented a CI/CD pipeline using GitHub Actions for automatic deployment of the Flask app to Azure App Service.
 -  Configured secure deployment using Azure publish profile and GitHub Secrets, and verified successful live deployment.
+-  Enabled both automatic and manual deployment triggers with real-time status monitoring via GitHub Actions.
 
 ## Team activities:
 
