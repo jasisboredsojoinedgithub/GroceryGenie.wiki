@@ -26,13 +26,13 @@ Date:  04/08/2025
 
 4) Completed UI refinement across key application pages:
 
-Login Page
+    Login Page
 
-Registration Page
+    Registration Page
 
-Home Page
+    Home Page
 
-Dashboard
+    Dashboard
 
 5) Enhanced user experience by aligning both frontend and backend functionalities with modern design and cloud-native infrastructure goals.
 
