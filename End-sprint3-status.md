@@ -18,7 +18,23 @@ Date:  04/08/2025
 
 ## Current Project Status: Green
 
-One of the key functionalities completed during this sprint was the successful integration of the Flask application with Microsoft Azure. This involved configuring the app to securely connect with Azure Blob Storage for handling media files. Specifically, we implemented the feature that allows users to upload and store their profile images directly into Azure containers. The integration ensures scalability and secure file handling, and the upload process has been optimized for reliability and speed. This enhancement not only improves the user experience but also aligns with our goal of leveraging cloud-native services for efficient data storage and management.
+1) Successfully integrated the Flask application with Microsoft Azure Blob Storage for secure media file handling.
+
+2) Implemented the feature to upload and store user profile images directly into Azure containers.
+
+3) Ensured scalable and secure cloud-based storage, optimizing the upload process for speed and reliability.
+
+4) Completed UI refinement across key application pages:
+
+Login Page
+
+Registration Page
+
+Home Page
+
+Dashboard
+
+5) Enhanced user experience by aligning both frontend and backend functionalities with modern design and cloud-native infrastructure goals.
 
 ## Team Goals for the upcoming week: 
 
@@ -40,6 +56,7 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 
 ## Team activities:
 
+Sprint Review Meeting (04/03/2025) – Discussed Functionalities that has to be completed by the week (All members attended).
 Sprint Review Meeting (04/06/2025) – Reviewed completed features, assessed pending tasks, and planned upcoming sprint goals (All members attended).
 
 ## Team Project Decisions:
