@@ -70,6 +70,11 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 - Finished enhancement of UI design For Login registration dashboard and home page
 - Starting with the user profile and other remaining pages for the next sprint
 
+**Sai Abhishek**
+- Tested /grocery_analyze and /analyze endpoints for image recognition and recipe suggestions.
+- Verified inventory updates and recipe accuracy across input scenarios.
+- Created and managed Sprint 3 testing checklist for API, UI, and DB validation.
+
 ## Team activities:
 
 Sprint Review Meeting (04/03/2025) – Discussed Functionalities that has to be completed by the week (All members attended).
