@@ -52,7 +52,9 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 
 
 ## Individual Team Member Status:
-**Jiamin**： - Implemented the /grocery_analyze endpoint to extract grocery items from an uploaded image and update the dashboard with detected items.
+**Jiamin**  
+-  Implemented the `/grocery_analyze` endpoint to extract grocery items from an uploaded image and update the dashboard with detected items.  
+-  Implemented the `/analyze` endpoint to generate recipe suggestions using OpenAI based on the current fridge inventory, and display them on the suggestion page.
 
 
 
