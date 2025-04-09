@@ -52,6 +52,8 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 
 
 ## Individual Team Member Status:
+**Jiamin**： - Implemented the /grocery_analyze endpoint to extract grocery items from an uploaded image and update the dashboard with detected items.
+
 
 
 ## Team activities:
