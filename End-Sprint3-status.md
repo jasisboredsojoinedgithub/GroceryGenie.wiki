@@ -66,6 +66,10 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 -  Configured secure deployment using Azure publish profile and GitHub Secrets, and verified successful live deployment.
 -  Enabled both automatic and manual deployment triggers with real-time status monitoring via GitHub Actions.
 
+**Niharika**
+- Finished enhancement of UI design For Login registration dashboard and home page
+- Starting with the user profile and other remaining pages for the next sprint
+
 ## Team activities:
 
 Sprint Review Meeting (04/03/2025) – Discussed Functionalities that has to be completed by the week (All members attended).
