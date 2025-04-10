@@ -12,7 +12,7 @@ Date:  04/08/2025
 | Manual addition & deletion of grocery items | :yellow_circle: | 80% |
 | Database for grocery tracking | :yellow_circle: | 70% |
 | Recipe recommendations based on fridge contents| :green_circle: | 100% |
-| CI/CD Pipeline (GitHub Actions for automated deployment) | :green_circle: | 100% |
+| CI/CD Pipeline (GitHub Actions for automated deployment) | :green_circle: | 90% |
 | Security (authentication & data protection) | :yellow_circle: | 50% |
 
 
