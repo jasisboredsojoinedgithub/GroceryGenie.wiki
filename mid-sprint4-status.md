@@ -18,25 +18,19 @@ Date:  04/16/2025
 
 ## Current Project Status: Green
 
-1) Successfully integrated the Flask application with Microsoft Azure Blob Storage for secure media file handling.
+Image Upload Integration: Users can now upload images through the frontend, which are stored in Azure Blob Storage. A public URL is generated and returned for further processing.
 
-2) Implemented the feature to upload and store user profile images directly into Azure containers.
+Recipe Generation Endpoint: The /analyze endpoint has been developed to generate recipe suggestions using OpenAI, based on the user's current fridge inventory. Suggestions are now displayed on the frontend.
 
-3) Ensured scalable and secure cloud-based storage, optimizing the upload process for speed and reliability.
-
-4) Completed UI refinement across key application pages:
-
-    Login Page
-
-    Registration Page
-
-    Home Page
-
-    Dashboard
-
-5) Enhanced user experience by aligning both frontend and backend functionalities with modern design and cloud-native infrastructure goals.
+Image Analysis Function: The backend now supports analyzing uploaded images to detect grocery items using the OpenAI Vision API. Detected items are saved (in Azure Blob or MongoDB) and sent to the frontend for confirmation or editing.
 
 ## Team Goals for the upcoming week: 
+
+Fix Recipe Display on Suggestion Page: styled recipe cards to enhance readability and align with the site’s UI.
+
+Implement Global Navigation Bar: Add a consistent navigation bar across all pages (Home, Inventory, Suggestion) to improve accessibility and user experience.
+
+Resolve Inventory Duplication: Prevent multiple entries of the same item; instead, update the quantity field when duplicates are detected.
 
 Comprehensive Testing
 Our goal is to finish testing. This includes implementing unit tests, integration tests, and end-to-end testing. We'll prioritize covering all core functionalities to catch edge cases early and improve code reliability across modules.
@@ -44,27 +38,20 @@ Our goal is to finish testing. This includes implementing unit tests, integratio
 CI/CD Pipeline Integration
 We aim to finalize and automate the Continuous Integration and Continuous Deployment (CI/CD) process. This includes configuring pipelines using GitHub Actions (or relevant tools) to automate testing, linting, builds, and deployment. The goal is to ensure a smooth and reliable flow from development to production environments.
 
-User Interface Refinement
-We’ll enhance the user experience by refining UI components for responsiveness, accessibility, and consistency. Feedback from internal stakeholders or users will be incorporated to improve layout, navigation, and overall usability, ensuring the front-end aligns with modern design standards.
-
-Deployment to Production
-Focus on deploying the latest build, verifying configurations, and ensuring seamless operation post-deployment.
-
-
 ## Individual Team Member Status:
 
 ## Team activities:
 
-Sprint Review Meeting (04/10/2025) – In the meeting we discussed , to break down the current issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
+Sprint Review Meeting (04/10/2025) – In the meeting we discussed, breaking down the issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
 
-Sprint Review Meeting (04/15/2025) – Reviewed completed task, track on pending tasks, and planned upcoming weak goal (All members attended).
+Sprint Review Meeting (04/15/2025) – Reviewed completed tasks, tracked on pending tasks, and planned upcoming weak goal (All members attended).
 
 ## Team Project Decisions:
 
-In the upcoming sprint, the primary goal is to extend the Azure integration by implementing functionality to retrieve user-uploaded images from Azure Blob Storage.
-Extract textual data such as ingredient names. Once extracted, the ingredient data will be saved to a separate Azure container designated for processed inputs. 
-This data will then serve as input for the AI-based recipe generation engine, which will generate personalized meal suggestions based on both the identified ingredients and the user’s existing inventory. 
-This sprint aims to bridge cloud storage, image processing, and AI-driven logic into a seamless feature that enhances the overall functionality of the application.
+As discussed in the meeting, the following key functionalities have been successfully completed and marked Ready For Testing
+For the upcoming week, we’ve aligned on the following tasks under Sprint 4 in dashboard
+With core features nearing completion, we will begin preparing for the final project presentation, focusing on polish, testing, and clear documentation.
+
 
 ## Other Comments:
 No other comments
