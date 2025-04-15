@@ -56,6 +56,7 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 ## Team activities:
 
 Sprint Review Meeting (04/10/2025) – In the meeting we discussed , to break down the current issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
+
 Sprint Review Meeting (04/15/2025) – Reviewed completed task, track on pending tasks, and planned upcoming weak goal (All members attended).
 
 ## Team Project Decisions:
