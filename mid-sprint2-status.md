@@ -40,6 +40,9 @@ _For each team member, describe what work was done in the past week, how it cont
 *  Niharika Mysore Prakasha : Completed user registration and login UI design sending authentication part for testing, Finished designing the cart page, 
     permission added to database need to connect the pages **This coming week**: need to complete the cart page with functional and connect pages to database
 
+** Monitha **
+- Managed team workflow by creating and assigning detailed GitHub tickets, ensuring tasks were clearly defined, prioritized, and aligned with sprint goals for each team member.
+
 ## Team activities:
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
