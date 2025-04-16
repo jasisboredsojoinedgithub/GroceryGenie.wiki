@@ -58,6 +58,10 @@ We aim to finalize and automate the Continuous Integration and Continuous Deploy
 - Integrated unit testing into the deployment workflow, added a sample backend test, and verified successful deployments via GitHub Actions and Azure logs.
 Currently working on securely connecting MongoDB through GitHub Secrets and verifying live database integration.
 
+**Abhishek**
+- Currently testing the backend features for image analysis, image URL retrieval, and recipe generation, focusing on response accuracy and integration with the UI.
+- Coordinating with the team to track progress and ensure all functionalities are working as expected.
+
 ## Team activities:
 
 Sprint Review Meeting (04/10/2025) – In the meeting we discussed, breaking down the issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
