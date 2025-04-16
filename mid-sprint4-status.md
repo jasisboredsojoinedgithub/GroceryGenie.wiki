@@ -43,6 +43,11 @@ We aim to finalize and automate the Continuous Integration and Continuous Deploy
 -  Implemented the dynamic functionality that automatically fetch the url of user uploaded image from azure blob storage and pass it to AI api.
 -  Working on User Role functionality
 
+**Monitha**
+- I’m organizing and creating individual GitHub tickets for each team member. This involves breaking down our project goals into actionable items, assigning responsibilities based on each team member’s strengths, and setting priorities and deadlines.
+
+- Also as UX designer contributing to the UI/UX improvements, I’m providing design feedback, aligning the visual direction with our project goals, and making sure our user-centric approach is maintained.
+
 ## Team activities:
 
 Sprint Review Meeting (04/10/2025) – In the meeting we discussed, breaking down the issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
