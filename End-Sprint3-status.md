@@ -75,6 +75,9 @@ Focus on deploying the latest build, verifying configurations, and ensuring seam
 - Verified inventory updates and recipe accuracy across input scenarios.
 - Created and managed Sprint 3 testing checklist for API, UI, and DB validation.
 
+**Monitha Kothuru**
+- contributed to the enhancement of UI design with niharika for the Login, Registration, Dashboard, and Home pages, ensuring consistency, usability, and alignment with the overall design system.
+
 ## Team activities:
 
 Sprint Review Meeting (04/03/2025) – Discussed Functionalities that has to be completed by the week (All members attended).
