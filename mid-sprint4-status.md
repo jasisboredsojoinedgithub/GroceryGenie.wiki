@@ -39,6 +39,9 @@ CI/CD Pipeline Integration
 We aim to finalize and automate the Continuous Integration and Continuous Deployment (CI/CD) process. This includes configuring pipelines using GitHub Actions (or relevant tools) to automate testing, linting, builds, and deployment. The goal is to ensure a smooth and reliable flow from development to production environments.
 
 ## Individual Team Member Status:
+**Dimpal**  
+-  Implemented the dynamic functionality that automatically fetch the url of user uploaded image from azure blob storage and pass it to AI api.
+-  Working on User Role functionality
 
 ## Team activities:
 
