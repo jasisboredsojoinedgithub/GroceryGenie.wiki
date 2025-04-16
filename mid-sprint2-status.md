@@ -33,15 +33,14 @@ Finish Sprint 2 and complete the photo upload feature. Develop the frontend desi
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Jiamin**: I have configured the database and merge the backend file. I also add the photo upload feature as front end interface and working on the backend logic.
+** Jiamin**: I have configured the database and merge the backend file. I also add the photo upload feature as front end interface and working on the backend logic.
      **This coming week:** compete the photo upload logic in the backend. Add navigation bar to link the pages.
    
 
-*  Niharika Mysore Prakasha : Completed user registration and login UI design sending authentication part for testing, Finished designing the cart page, 
+** Niharika Mysore Prakasha : Completed user registration and login UI design sending authentication part for testing, Finished designing the cart page, 
     permission added to database need to connect the pages **This coming week**: need to complete the cart page with functional and connect pages to database
 
-** Monitha **
-- Managed team workflow by creating and assigning detailed GitHub tickets, ensuring tasks were clearly defined, prioritized, and aligned with sprint goals for each team member.
+** Monitha: Managed team workflow by creating and assigning detailed GitHub tickets, ensuring tasks were clearly defined, prioritized, and aligned with sprint goals for each team member.
 
 ## Team activities:
 
