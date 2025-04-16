@@ -48,6 +48,11 @@ We aim to finalize and automate the Continuous Integration and Continuous Deploy
 
 - Also as UX designer contributing to the UI/UX improvements, I’m providing design feedback, aligning the visual direction with our project goals, and making sure our user-centric approach is maintained.
 
+**Niharika**
+- Completed the UI components for login, registration, and user profile to support smooth user onboarding and profile management.
+- Currently coordinating with the team to merge UI changes with the main project branch.
+- Will begin working on the project presentation (PPT) next week as part of the final sprint deliverables.
+
 ## Team activities:
 
 Sprint Review Meeting (04/10/2025) – In the meeting we discussed, breaking down the issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
