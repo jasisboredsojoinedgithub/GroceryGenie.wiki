@@ -46,6 +46,10 @@ _For each team member, describe what work was done in the past week, how it cont
 *  Niharika Mysore Prakasha : Connected cart page UI to database, completed user authentication testing.
  **This coming week**: Implement final cart functionalities and refine UI/UX based on usability testing feedback.
 
+** Monitha: Assisted Niharika in connecting the Cart page UI to the database and supported the completion of user authentication testing to ensure a smooth user flow. Also Focused on implementing final cart functionalities and refining the UI/UX based on insights gathered from usability testing for the next week.
+
+
+
 ## Team activities:
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
