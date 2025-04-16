@@ -53,6 +53,11 @@ We aim to finalize and automate the Continuous Integration and Continuous Deploy
 - Currently coordinating with the team to merge UI changes with the main project branch.
 - Will begin working on the project presentation (PPT) next week as part of the final sprint deliverables.
 
+**Rishika**
+- Set up the CI/CD pipeline using GitHub Actions to automatically build, test, and deploy the Flask backend to Azure App Service on push to the main branch.
+- Integrated unit testing into the deployment workflow, added a sample backend test, and verified successful deployments via GitHub Actions and Azure logs.
+Currently working on securely connecting MongoDB through GitHub Secrets and verifying live database integration.
+
 ## Team activities:
 
 Sprint Review Meeting (04/10/2025) – In the meeting we discussed, breaking down the issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
