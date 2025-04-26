@@ -1,19 +1,18 @@
 Project Status Update
 
-Mid of Sprint 4
-Date:  04/16/2025
+End of Sprint 4
+Date:  04/23/2025
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Image Upload (detect items) | :green_circle: | 90% |
-| Manual addition & deletion of grocery items | :yellow_circle: | 80% |
-| Database for grocery tracking | :yellow_circle: | 70% |
+| Image Upload (detect items) | :green_circle: | 100% |
+| Database for grocery tracking | :green_circle: | 100% |
 | Recipe recommendations based on fridge contents| :green_circle: | 100% |
-| CI/CD Pipeline (GitHub Actions for automated deployment) | :green_circle: | 90% |
-| Security (authentication & data protection) | :yellow_circle: | 50% |
+| CI/CD Pipeline (GitHub Actions for automated deployment) | :green_circle: | 100% |
+| Security (authentication) | :green_circle:| 100% |
 
 
 ## Current Project Status: Green
@@ -26,54 +25,36 @@ Image Analysis Function: The backend now supports analyzing uploaded images to d
 
 ## Team Goals for the upcoming week: 
 
-Fix Recipe Display on Suggestion Page: styled recipe cards to enhance readability and align with the site’s UI.
-
-Implement Global Navigation Bar: Add a consistent navigation bar across all pages (Home, Inventory, Suggestion) to improve accessibility and user experience.
-
-Resolve Inventory Duplication: Prevent multiple entries of the same item; instead, update the quantity field when duplicates are detected.
-
-Comprehensive Testing
-Our goal is to finish testing. This includes implementing unit tests, integration tests, and end-to-end testing. We'll prioritize covering all core functionalities to catch edge cases early and improve code reliability across modules.
-
-CI/CD Pipeline Integration
-We aim to finalize and automate the Continuous Integration and Continuous Deployment (CI/CD) process. This includes configuring pipelines using GitHub Actions (or relevant tools) to automate testing, linting, builds, and deployment. The goal is to ensure a smooth and reliable flow from development to production environments.
+Working on improving the project
+Future Scope:
+Refining UI
+Manual Inventory System
+Refining of the recipe Generation page
+Also Improving Image Recognition
 
 ## Individual Team Member Status:
 **Dimpal**  
--  Implemented the dynamic functionality that automatically fetch the url of user uploaded image from azure blob storage and pass it to AI api.
--  Working on User Role functionality
-
+-  Completed all the functionalities assigned for Sprint 4
 **Monitha**
-- I’m organizing and creating individual GitHub tickets for each team member. This involves breaking down our project goals into actionable items, assigning responsibilities based on each team member’s strengths, and setting priorities and deadlines.
-
-- Also as UX designer contributing to the UI/UX improvements, I’m providing design feedback, aligning the visual direction with our project goals, and making sure our user-centric approach is maintained.
-
+- Completed all the functionalities assigned for Sprint 4
 **Niharika**
-- Completed the UI components for login, registration, and user profile to support smooth user onboarding and profile management.
-- Currently coordinating with the team to merge UI changes with the main project branch.
-- Will begin working on the project presentation (PPT) next week as part of the final sprint deliverables.
-
+- Completed all the functionalities assigned for Sprint 4
 **Rishika**
-- Set up the CI/CD pipeline using GitHub Actions to automatically build, test, and deploy the Flask backend to Azure App Service on push to the main branch.
-- Integrated unit testing into the deployment workflow, added a sample backend test, and verified successful deployments via GitHub Actions and Azure logs.
-Currently working on securely connecting MongoDB through GitHub Secrets and verifying live database integration.
-
+- Completed all the functionalities assigned for Sprint 4
 **Abhishek**
-- Currently testing the backend features for image analysis, image URL retrieval, and recipe generation, focusing on response accuracy and integration with the UI.
-- Coordinating with the team to track progress and ensure all functionalities are working as expected.
+- Completed all the functionalities assigned for Sprint 4
 
 ## Team activities:
 
-Sprint Review Meeting (04/10/2025) – In the meeting we discussed, breaking down the issues left and moving the Sprint 3 issue to Sprint 4. Discussed testing and deployment part under Sprint 4.
+Sprint Review Meeting (04/17/2025) – In the meeting we discussed, the high priority functionalities that needs to be completed for the final demo
 
-Sprint Review Meeting (04/15/2025) – Reviewed completed tasks, tracked on pending tasks, and planned upcoming weak goal (All members attended).
+Sprint Review Meeting (04/20/2025) – Reviewed completed tasks, tracked on pending tasks, and planned for presentation
+
+Sprint Review Meeting (04/22/2025)- Made sure the Presentation was complete along with all the functionalities
 
 ## Team Project Decisions:
 
-As discussed in the meeting, the following key functionalities have been successfully completed and marked Ready For Testing
-For the upcoming week, we’ve aligned on the following tasks under Sprint 4 in dashboard
-With core features nearing completion, we will begin preparing for the final project presentation, focusing on polish, testing, and clear documentation.
-
+As discussed in the meeting, the following key functionalities have been successfully completed and the primary goal of the project has been achieved by taking the other functionalities to the future scope. And the presentation has been prepared.
 
 ## Other Comments:
 No other comments
