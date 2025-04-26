@@ -27,20 +27,24 @@ Image Analysis Function: The backend now supports analyzing uploaded images to d
 
 Working on improving the project
 Future Scope:
-Refining UI
-Manual Inventory System
-Refining of the recipe Generation page
+Refining UI,
+Manual Inventory System,
+Refining of the recipe Generation page,
 Also Improving Image Recognition
 
 ## Individual Team Member Status:
 **Dimpal**  
 -  Completed all the functionalities assigned for Sprint 4
+
 **Monitha**
 - Completed all the functionalities assigned for Sprint 4
+
 **Niharika**
 - Completed all the functionalities assigned for Sprint 4
+
 **Rishika**
 - Completed all the functionalities assigned for Sprint 4
+
 **Abhishek**
 - Completed all the functionalities assigned for Sprint 4
 
